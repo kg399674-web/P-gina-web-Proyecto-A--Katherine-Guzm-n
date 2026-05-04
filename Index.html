@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Hosting</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    .imagenes {
+      display: flex;
+      gap: 15px;
+      margin: 20px 0;
+    }
+    .imagenes img {
+      width: 280px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+    .definicion {
+      background-color: #f0f8ff;
+      border-left: 5px solid #007bff;
+      padding: 15px;
+      margin: 20px 0;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+  <h1>HOSTING</h1>
+
+  <!-- DEFINICIÓN -->
+  <div class="definicion">
+    <h2>¿Qué es el Hosting?</h2>
+    <p>El hosting o alojamiento web es un servicio que permite a personas y organizaciones 
+    publicar su sitio web en Internet. Un proveedor de hosting ofrece la tecnología y los 
+    servidores necesarios para que tu página web sea visible en la red. Es como alquilar 
+    un espacio en internet donde se guardan todos los archivos, imágenes y contenido de 
+    tu sitio web para que cualquier persona pueda acceder a él desde cualquier parte del mundo.</p>
+  </div>
+
+  <!-- IMÁGENES -->
+  <div class="imagenes">
+    <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=400" alt="Servidor">
+    <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=400" alt="Data center">
+    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400" alt="Hosting web">
+  </div>
+
+  <h2>Tipos de Hosting</h2>
+  <h3>Características de un Hosting</h3>
+
+  <script>
+    const palabras = [
+      "Hosting Compartido: Es la solución de alojamiento más simple que existe. Es ideal si tu sitio tiene un bajo volumen y tráfico.",
+      "Hosting VPS: Es más costoso que el alojamiento compartido, pero brinda más personalización y mejor rendimiento.",
+      "Hosting dedicado: Tu empresa tiene el control total sobre los sistemas y la seguridad.",
+      "Hosting Administrado: El proveedor administrará tu servidor. Ideal para empresas sin personal técnico.",
+      "Hosting en la nube: Permite que muchos servidores trabajen juntos en un espacio virtual.",
+      "Características:",
+      "1. Conectividad: Necesitas conexión a internet para acceder a la información.",
+      "2. Almacenamiento: La información se resguarda en grandes bases de datos.",
+      "3. Capacidad: Requieren amplia disponibilidad de espacio e infraestructura.",
+      "4. Integración: Incluyen dominio web y correo electrónico.",
+      "5. Accesibilidad: No perderás tu información si algo le ocurre a tu equipo."
+    ];
+
+    palabras.forEach(p => {
+      const div = document.createElement("div");
+      div.textContent = p;
+      div.style.marginBottom = "10px";
+      document.body.appendChild(div);
+    });
+  </script>
+
+</body>
+</html>
